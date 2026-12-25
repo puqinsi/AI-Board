@@ -16,8 +16,6 @@
 
 ## 下载与安装
 
-[**v1.0.0 · 首个正式版**](https://github.com/puqinsi/AI-Board/releases/tag/v1.0.0) 沿用测试版的本地数据目录。已使用测试版的用户可以保留现有备忘和设置。
-
 适用于 **Apple Silicon（M 系列）Mac，macOS 13 或更高版本**。支持单独使用 Codex 或 Antigravity，也可以同时使用。预编译包不支持 Intel Mac。
 
 1. 在终端运行 `/usr/bin/python3 --version`。需要 Python 3.9 或更高版本。如果系统提示安装开发者工具，请先运行 `xcode-select --install` 并完成安装。
